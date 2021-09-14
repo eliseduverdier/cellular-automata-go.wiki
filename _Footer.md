@@ -1,0 +1,1 @@
+This is the footer | Go back to [the repo](https://github.com/eliseduverdier/cellular-automata-go/)
